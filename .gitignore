@@ -1,0 +1,20 @@
+# Build outputs
+*.o
+*.exe
+*.hex
+*.bin
+
+# Arduino Uno
+*.ino
+
+# Atmel Studio
+*.atsln
+*.atsuo
+
+# AVR
+*.elf
+*.map
+*.eep
+
+# General
+*.log
